@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Xhzmsg" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#8AA1FF</item>
+        <item name="colorOnPrimary">#141B33</item>
+        <item name="colorPrimaryContainer">@color/brand_container_night</item>
+        <item name="colorOnPrimaryContainer">#DCE4FF</item>
+        <item name="colorSecondary">#A9B8FF</item>
+        <item name="android:colorBackground">@color/surface_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorSurfaceVariant">#1B1E27</item>
+        <item name="android:statusBarColor">@color/surface_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/surface_dark</item>
+    </style>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">xhzmsg</string>
+    <string name="channel_hint">发点什么…</string>
+    <string name="send">发送</string>
+    <string name="join_channel">加入频道</string>
+    <string name="manage_channels">管理频道</string>
+    <string name="export_history">导出历史</string>
+    <string name="import_history">导入历史</string>
+    <string name="export_seeds">导出种子包</string>
+    <string name="relay_status">节点状态</string>
+    <string name="edit_nickname">修改昵称</string>
+    <string name="theme">深浅色</string>
+    <string name="about">关于</string>
+    <string name="export_archive">导出存档（archive.jsonl）</string>
+    <string name="reconnect">重连所有节点</string>
+    <string name="empty_messages">这里还很安静。说句话，让它热闹起来。</string>
+    <string name="identity_prefix">我的身份</string>
+</resources>

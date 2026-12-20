@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#5B7CFA</color>
+    <color name="brand_dark">#3D5BD9</color>
+    <color name="brand_container">#E3E9FF</color>
+    <color name="brand_container_night">#1E2A4D</color>
+    <color name="surface_light">#F7F8FC</color>
+    <color name="surface_dark">#12141A</color>
+    <color name="bubble_light">#FFFFFF</color>
+    <color name="bubble_dark">#1C1F27</color>
+    <color name="bubble_own_light">#E6ECFF</color>
+    <color name="bubble_own_dark">#23305C</color>
+    <color name="text_muted">#8A8F9C</color>
+    <color name="status_online">#3CCF91</color>
+    <color name="status_offline">#E06A6A</color>
+    <color name="avatar_a">#6C8DFF</color>
+    <color name="avatar_b">#48B39A</color>
+    <color name="avatar_c">#E08A5B</color>
+    <color name="avatar_d">#9C7BE0</color>
+    <color name="avatar_e">#D96A9C</color>
+    <color name="avatar_f">#4FA3D9</color>
+</resources>
