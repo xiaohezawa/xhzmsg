@@ -70,7 +70,7 @@ echo "sdk.dir=/path/to/Android/Sdk" > local.properties
 ./gradlew :app:assembleDebug
 ```
 
-需要 JDK 17 与 Android SDK（platforms;android-34、build-tools;34.0.0）。产物在 `app/build/outputs/apk/debug/app-debug.apk`，单测用 `./gradlew :app:testDebugUnitTest`。
+`local.properties` 指向本机的 Android SDK。产物在 `app/build/outputs/apk/debug/app-debug.apk`，单测用 `./gradlew :app:testDebugUnitTest`。
 
 ## 已知限制
 
